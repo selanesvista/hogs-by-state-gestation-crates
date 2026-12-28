@@ -1,0 +1,12 @@
+STATE_NME,PASSED_YEAR,DEADLINE_YEAR,LAW_TYPE,PRE_BIRTH_EXCEPTION_DAYS,NOTE,SOURCE,DATE_CHECKED
+Arizona,2006,2012,production,7,Covers pregnant pigs,https://azleg.gov/ars/13/02910-07.htm,2026-12-26
+California,2008,2015,production_and_sales,5,Prop 12 (2018) added pork sales ban; sow standard 2022; sales enforceable July 2023,https://www.cdfa.ca.gov/ahfss/pdfs/Prop12_HSC.pdf,2026-12-26
+Colorado,2008,2018,production,12,Covers confirmed pregnant sows; link is the 2008 session law,https://content.leg.colorado.gov/sites/default/files/images/olls/2008a_sl_228.pdf,2026-12-28
+Florida,2002,2008,production,7,Covers pigs during pregnancy,https://www.flsenate.gov/laws/constitution?amp=&sub_id=undefined,2026-12-28
+Maine,2009,2011,production,7,Exception runs until weaning; 2011 date not confirmed in statute,https://legislature.maine.gov/statutes/7/title7sec4020.html,2026-12-26
+Massachusetts,2016,2022,production_and_sales,5,Pork sales rules effective Aug 2023,https://malegislature.gov/Laws/SessionLaws/Acts/2016/Chapter333,2026-12-26
+Michigan,2009,2020,production,7,Covers confirmed pregnant sows,https://legislature.mi.gov/documents/mcl/pdf/MCL-287-746.pdf,2026-12-26
+New Jersey,2023,2024,production,14,Rule operative Nov 20 2024,https://www.nj.gov/oal/rules/pdf/UAP%20Rules%20Notice%20(1_1-14.3)%20(56%20N.J.R.%201555(a)).pdf,2026-12-28
+Ohio,2010,2026,production,,Regulation; stalls allowed until pregnancy is confirmed,https://codes.ohio.gov/ohio-administrative-code/rule-901:12-8-02,2026-12-26
+Oregon,2007,2012,production,7,Covers pregnant pigs,https://www.oregonlegislature.gov/bills_laws/ors/ors600.html,2026-12-26
+Rhode Island,2012,2013,production,,Pre-birth days not confirmed after 2018 amendment,https://webserver.rilegislature.gov/Statutes/TITLE4/4-1.1/4-1.1-3_4-1.1-3.htm,2026-12-26
